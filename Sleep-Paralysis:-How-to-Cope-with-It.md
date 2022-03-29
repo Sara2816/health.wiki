@@ -7,7 +7,7 @@ During sleep paralysis, it so happens that the brain sends signals for your musc
 
 **How Does Being in Sleep Paralysis Feel Like?**
 
-Being in sleep paralysis is a very critical experience when you have suddenly woken up from sleep and are aware of your current surroundings and know that you are not dreaming. You can move your eyes and breathe but not your muscles. Many people experience hearing sounds or hallucinating seeing someone.
+Being in [sleep paralysis](https://www.nectarsleep.com/posts/sleep-paralysis/) is a very critical experience when you have suddenly woken up from sleep and are aware of your current surroundings and know that you are not dreaming. You can move your eyes and breathe but not your muscles. Many people experience hearing sounds or hallucinating seeing someone.
 
 **What Causes Hypnosis?**
 
@@ -19,7 +19,7 @@ Some people experience sleep paralysis because of a sleep disorder. The conditio
 
 The most common symptom of sleep paralysis is an episode of hypnosis. This is a sudden jerking movement during sleep, which may not be a real waking sensation. Regardless of the cause of the sleep disturbance, it is important to seek treatment as soon as possible. 
 
-Often, people who suffer from sleep paralysis find it hard to fall back to sleep. While this can be a scary and frustrating experience, it is typically harmless. There are ways to cope with the episodes and avoid the psychological distress they can cause. One way to reduce the chance of having a recurring episode is to practise good sleep hygiene. Ideally, numerous ways will assist you in coping with sleep paralysis. Listed below are the most common and easiest ways to cope with sleep paralysis.
+Often, people who suffer from sleep paralysis find it [hard to fall back to sleep](https://www.dreamcloudsleep.com/posts/drinks-that-help-you-sleep/). While this can be a scary and frustrating experience, it is typically harmless. There are ways to cope with the episodes and avoid the psychological distress they can cause. One way to reduce the chance of having a recurring episode is to practise good sleep hygiene. Ideally, numerous ways will assist you in coping with sleep paralysis. Listed below are the most common and easiest ways to cope with sleep paralysis.
 
 **Coping With Sleep Paralysis?**
 
